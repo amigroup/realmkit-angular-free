@@ -39,3 +39,10 @@ Thumbs.db
 
 # Local issue tracker
 .scratch/
+
+# OS files
+._*
+desktop.ini
+# IDE and editor files
+*.iml
+*.swp
